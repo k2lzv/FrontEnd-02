@@ -1,0 +1,38 @@
+*{
+    transition:background-color 0.5s, color 0.5;
+
+}
+:root{
+    --main-color: #09c;
+    --text-color: black;
+    --main-bg: rgb(215,214,214);
+}
+:root:has(input[id="theme"]:checked ){
+    --main-color:rgb(49,49,49);
+    --text-color: white;
+    --main-bg:black;
+
+}
+body{
+    background-color: var(--main-bg);
+}
+div{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--main-color);
+    color:var(--text-color)
+}
+input[id="theme"]{
+    display : none;
+}
+label{
+    display: block;
+    background-color: tomato;
+    padding: 20px;
+    color: white;
+    font-family: 'Cou:rier New', Courier, monospace;
+    width:fit-content;
+    margin:auto;
+    border-radius: 10px;
+    cursor:pointer;
+
+}
